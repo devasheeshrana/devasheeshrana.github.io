@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Devasheesh Rana | AI &amp; Embedded Systems Portfolio</title>
+  <meta name="description" content="Engineering portfolio of Devasheesh Rana, featuring a bilingual retrieval-based voice assistant, SMS classification, and embedded sensor systems.">
+  <meta name="theme-color" content="#f9f9fc">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><a class="brand" href="#main"><b>dr<span>.</span></b> Devasheesh Rana</a><nav aria-label="Primary"><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="intro">
+      <p class="kicker"><i></i> Engineering portfolio</p>
+      <h1 id="name">Devasheesh<br><em>Rana.</em></h1>
+      <p class="lead">I’m an ECE undergraduate pursuing AI engineering. I bring experience across machine learning, hands-on robotics, and software development.</p>
+      <p class="location">Open to internships and graduate roles &nbsp; / &nbsp; Noida, India</p>
+      <div class="actions"><a class="btn primary" href="#work">Explore projects</a><a class="btn" href="assets/devasheesh-rana-resume.pdf">View résumé</a></div>
+    </div>
+    <figure class="surface"><img src="assets/surface.webp" width="1000" height="1000" alt=""><figcaption><span>Signal study</span><span>Parametric surface</span></figcaption></figure>
+  </section>
+  <section class="section wrap" id="skills">
+    <h2>What I bring to a team<span>.</span></h2>
+    <div class="strengths">
+      <article><h3>AI engineering</h3><p>I can turn a model into a service and evaluate where it falls short. For SMS filtering, I measured how much spam the model caught alongside overall accuracy. For Sahayak, I designed the retrieval step and the fallback users get if a service fails.</p></article>
+      <article><h3>Electronics &amp; embedded systems</h3><p>I can write firmware that connects sensor readings, user input, and physical movement. My rover brings those pieces together on one board. My environmental monitor carries readings beyond the board to a server.</p></article>
+      <article><h3>Software &amp; IT</h3><p>I’ve built a website for a paying client using Next.js, React, and TypeScript. I can contribute to a web interface as well as the services behind it, drawing on my experience writing Python APIs and connecting applications over HTTP.</p></article>
+    </div>
+  </section>
+  <section class="section wrap" id="work">
+    <div class="sectionhead"><h2>Selected projects<span>.</span></h2><a href="https://github.com/devasheeshrana">GitHub profile</a></div>
+    <article class="feature">
+      <div><p class="kicker">Voice AI &nbsp;/&nbsp; Retrieval</p><h3>Sahayak</h3><p class="subtitle">A bilingual PAN card assistant</p>
+      <p>I built Sahayak for people who would rather ask a question in Hindi or English than search through application instructions. It retrieves relevant PAN guidance from Qdrant, passes it to a language model, and reads the answer aloud.</p>
+      <p>Session tracking lets a user return to their application step. A fallback response keeps the conversation usable when an external service fails.</p>
+      <div class="tags"><span>Python</span><span>Flask</span><span>Qdrant</span><span>Groq</span><span>Rime TTS</span></div>
+      <div class="links"><a href="https://www.youtube.com/watch?v=kHfGnc9VZYU">Watch demo</a><a href="https://github.com/devasheeshrana/sahayak-pan-assistant">Source code</a></div></div>
+      <a class="screen" href="assets/sahayak.webp" aria-label="Open the Sahayak interface screenshot"><img src="assets/sahayak.webp" alt="Sahayak home screen with PAN Card available for voice guidance" loading="lazy"></a>
+    </article>
+    <div class="pair project-grid">
+      <article><p class="kicker">Machine learning &nbsp;/&nbsp; NLP</p><h3>SMS spam classifier</h3><p>I compared Naive Bayes and logistic regression on the SMS Spam Collection dataset, using TF-IDF features. A Flask endpoint returns a prediction for each incoming message.</p><div class="metrics"><div><b>≈97%</b><small>Overall accuracy</small></div><div><b>≈81%</b><small>Spam recall</small></div></div><a href="https://github.com/devasheeshrana/spam-detection-nlp">Explore classifier code</a></article>
+      <article><p class="kicker">Embedded systems &nbsp;/&nbsp; Robotics</p><h3>Autonomous Target Rover</h3><p>I built a four-wheeled Arduino rover that supports Bluetooth driving and autonomous ultrasonic scanning. I wrote the embedded C++ that coordinates wireless commands, distance sensing, and motor control on the same microcontroller.</p><div class="tags"><span>Arduino Uno</span><span>C++</span><span>Bluetooth</span><span>Ultrasonic sensing</span></div></article>
+      <article><p class="kicker">Embedded systems &nbsp;/&nbsp; IoT</p><h3>Environmental monitor</h3><p>I connected a DHT11 sensor to an Arduino Uno to measure temperature and humidity. The board shows readings on an LCD while a Python client forwards them to a Flask server over HTTP.</p><div class="flow"><span>Sensor</span><i></i><span>Arduino</span><i></i><span>Flask API</span></div><a href="https://github.com/devasheeshrana/iot-temperature-humidity-monitor">Explore hardware and code</a></article>
+    </div>
+  </section>
+  <section id="background" class="band"><div class="wrap background"><div><p class="kicker">Background</p><h2>Engineering<br>in practice<span>.</span></h2></div>
+    <div class="history"><article><p class="kicker">June 2026 &nbsp;/&nbsp; Mathura</p><h3>Engineering intern</h3><strong>Dakshinanchal Vidyut Vitran Nigam Limited</strong><p>During four weeks with Electricity Urban Technical Division-II, I observed how crews monitor loads, maintain substations, and work safely around 11 kV and low-voltage distribution equipment.</p></article>
+    <article><p class="kicker">2023–2027 &nbsp;/&nbsp; Noida</p><h3>B.Tech. in Electronics and Communication Engineering</h3><p>JSS Academy of Technical Education, Noida<br>Expected graduation in 2027 &nbsp;·&nbsp; Aggregate GPA 7.78</p></article></div></div></section>
+  <section class="section wrap creds"><h2>Credentials<span>.</span></h2>
+    <ul>
+      <li><a href="assets/oracle-ai.pdf"><strong>Oracle Cloud Infrastructure Certified AI Foundations Associate</strong><span>Oracle · September 2026</span></a></li>
+      <li><a href="assets/machine-learning.pdf"><strong>Machine Learning Using Python Programming</strong><span>SWAYAM · Banaras Hindu University · 85.6%</span></a></li>
+      <li><a href="assets/aws-ml.pdf"><strong>Fundamentals of Machine Learning and Artificial Intelligence</strong><span>AWS Training &amp; Certification · August 2026</span></a></li>
+      <li><a href="assets/sql.png"><strong>Intro to SQL</strong><span>Kaggle Learn · November 2026</span></a></li>
+      <li><a href="assets/analytics-simulation.pdf"><strong>Data Analytics Job Simulation</strong><span>Deloitte via Forage · August 2026</span></a></li>
+      <li><a href="assets/starforge.jpeg"><strong>StarForge Hackathon · Online screening participation</strong><span>Team YetToExist · E-Cell, JSS Noida · 2026</span></a></li>
+    </ul>
+  </section>
+  <section id="contact" class="contact"><div class="wrap"><p class="kicker">Contact</p><h2>Let’s work together<span>.</span></h2><p>Hiring an intern or graduate engineer? I’d love to hear about your team’s work, especially in applied AI. I’m also open to embedded systems, software engineering, and IT opportunities.</p><a class="mail" href="mailto:devasheesh1412@gmail.com">devasheesh1412@gmail.com</a><div class="links"><a href="https://www.linkedin.com/in/devasheeshrana/">LinkedIn</a><a href="https://github.com/devasheeshrana">GitHub</a><a href="assets/devasheesh-rana-resume.pdf">Résumé</a></div></div></section>
+</main></body></html>
